@@ -1,0 +1,198 @@
+{
+ "prod1000041": {
+  "minimo": 3350.0,
+  "stock": false
+ },
+ "prod1120051": {
+  "minimo": 5360.0,
+  "stock": true
+ },
+ "prod1120058": {
+  "minimo": 6250.0,
+  "stock": true
+ },
+ "prod1120059": {
+  "minimo": 5800.0,
+  "stock": true
+ },
+ "prod1120060": {
+  "minimo": 6690.0,
+  "stock": false
+ },
+ "prod1130042": {
+  "minimo": 2850.0,
+  "stock": false
+ },
+ "prod1130043": {
+  "minimo": 3050.0,
+  "stock": false
+ },
+ "prod1130063": {
+  "minimo": 9000.0,
+  "stock": true
+ },
+ "prod180052": {
+  "minimo": 1300.0,
+  "stock": false
+ },
+ "prod180063": {
+  "minimo": 1299.0,
+  "stock": false
+ },
+ "prod270038": {
+  "minimo": 3000.0,
+  "stock": false
+ },
+ "prod350037": {
+  "minimo": 1953.0,
+  "stock": false
+ },
+ "prod400038": {
+  "minimo": 1600.0,
+  "stock": false
+ },
+ "prod400039": {
+  "minimo": 5190.0,
+  "stock": false
+ },
+ "prod400040": {
+  "minimo": 2259.0,
+  "stock": false
+ },
+ "prod400041": {
+  "minimo": 3500.0,
+  "stock": false
+ },
+ "prod410042": {
+  "minimo": 999.0,
+  "stock": false
+ },
+ "prod410043": {
+  "minimo": 3300.0,
+  "stock": false
+ },
+ "prod410044": {
+  "minimo": 3000.0,
+  "stock": false
+ },
+ "prod560043": {
+  "minimo": 1280.0,
+  "stock": false
+ },
+ "prod570048": {
+  "minimo": 2979.0,
+  "stock": true
+ },
+ "prod570049": {
+  "minimo": 3010.0,
+  "stock": false
+ },
+ "prod570050": {
+  "minimo": 1400.0,
+  "stock": false
+ },
+ "prod570051": {
+  "minimo": 4300.0,
+  "stock": false
+ },
+ "prod570052": {
+  "minimo": 1600.0,
+  "stock": false
+ },
+ "prod570054": {
+  "minimo": 4320.0,
+  "stock": false
+ },
+ "prod570055": {
+  "minimo": 3100.0,
+  "stock": false
+ },
+ "prod640046": {
+  "minimo": 950.0,
+  "stock": false
+ },
+ "prod790049": {
+  "minimo": 1600.0,
+  "stock": false
+ },
+ "prod790050": {
+  "minimo": 3900.0,
+  "stock": false
+ },
+ "prod800037": {
+  "minimo": 3350.0,
+  "stock": true
+ },
+ "prod800038": {
+  "minimo": 1700.0,
+  "stock": false
+ },
+ "prod800039": {
+  "minimo": 2230.0,
+  "stock": false
+ },
+ "prod800040": {
+  "minimo": 1700.0,
+  "stock": false
+ },
+ "prod800042": {
+  "minimo": 2799.0,
+  "stock": false
+ },
+ "prod910037": {
+  "minimo": 2480.0,
+  "stock": true
+ },
+ "prod920053": {
+  "minimo": 1809.0,
+  "stock": false
+ },
+ "prod920054": {
+  "minimo": 2709.0,
+  "stock": false
+ },
+ "prod920055": {
+  "minimo": 3710.0,
+  "stock": false
+ },
+ "prod950066": {
+  "minimo": 1299.0,
+  "stock": false
+ },
+ "prod950067": {
+  "minimo": 2480.0,
+  "stock": false
+ },
+ "prod970037": {
+  "minimo": 5260.0,
+  "stock": true
+ },
+ "prod970038": {
+  "minimo": 4840.0,
+  "stock": false
+ },
+ "prod970039": {
+  "minimo": 6120.0,
+  "stock": false
+ },
+ "prod970040": {
+  "minimo": 5690.0,
+  "stock": false
+ },
+ "prod970041": {
+  "minimo": 3679.0,
+  "stock": true
+ },
+ "prod970042": {
+  "minimo": 2630.0,
+  "stock": false
+ },
+ "prod980038": {
+  "minimo": 2150.0,
+  "stock": false
+ },
+ "prod980039": {
+  "minimo": 2500.0,
+  "stock": false
+ }
+}
