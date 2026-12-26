@@ -1,0 +1,8 @@
+{
+  "descuento_minimo": 30,
+  "modelos": {
+    "iPhone 16 Pro": 2800,
+    "iPhone 17": 3500
+  },
+  "solo_modelos_de_la_lista": false
+}
